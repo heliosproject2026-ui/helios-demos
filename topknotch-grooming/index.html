@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Knotch Grooming | Spring, TX | Professional Dog & Pet Grooming</title>
+<style>
+  :root{
+    --navy:#1f2937; --gold:#d4a24c; --cream:#faf7f2; --gray:#6b7280;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Segoe UI', system-ui, sans-serif; color:var(--navy); background:var(--cream); line-height:1.6;}
+  a{text-decoration:none; color:inherit;}
+  header{background:var(--navy); color:#fff; position:sticky; top:0; z-index:100;}
+  .nav-wrap{max-width:1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:16px 24px;}
+  .logo{font-size:1.4rem; font-weight:700; letter-spacing:.5px;}
+  .logo span{color:var(--gold);}
+  nav ul{list-style:none; display:flex; gap:28px;}
+  nav a{font-weight:500; font-size:.95rem;}
+  .cta-btn{background:var(--gold); color:#1f2937; padding:10px 22px; border-radius:30px; font-weight:700; display:inline-block;}
+  .hero{max-width:1100px; margin:0 auto; padding:70px 24px 60px; display:flex; align-items:center; gap:50px; flex-wrap:wrap;}
+  .hero-text{flex:1; min-width:280px;}
+  .hero-text h1{font-size:2.6rem; margin-bottom:18px; line-height:1.15;}
+  .hero-text p{font-size:1.1rem; color:var(--gray); margin-bottom:26px; max-width:480px;}
+  .badge{display:inline-flex; align-items:center; gap:8px; background:#fff; border:1px solid #eee; padding:8px 16px; border-radius:30px; font-size:.9rem; font-weight:600; margin-bottom:20px;}
+  .stars{color:var(--gold);}
+  .hero-img{flex:1; min-width:280px; height:340px; border-radius:16px; background:linear-gradient(135deg,#d4a24c33,#1f293722); display:flex; align-items:center; justify-content:center; font-size:5rem;}
+  section{padding:60px 24px;}
+  .section-inner{max-width:1100px; margin:0 auto;}
+  h2{font-size:2rem; margin-bottom:12px; text-align:center;}
+  .sub{text-align:center; color:var(--gray); margin-bottom:40px;}
+  .services-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:24px;}
+  .service-card{background:#fff; padding:28px; border-radius:12px; box-shadow:0 4px 14px rgba(0,0,0,.05); text-align:center;}
+  .service-card .ico{font-size:2.2rem; margin-bottom:12px;}
+  .service-card h3{margin-bottom:8px; font-size:1.15rem;}
+  .service-card p{color:var(--gray); font-size:.95rem;}
+  .reviews{background:#fff;}
+  .review-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px;}
+  .review-card{background:var(--cream); padding:24px; border-radius:12px;}
+  .review-card .stars{margin-bottom:10px;}
+  .review-card p{font-style:italic; color:#374151; margin-bottom:12px;}
+  .review-card .who{font-weight:700; font-size:.9rem;}
+  .faq{max-width:760px; margin:0 auto;}
+  .faq-item{border-bottom:1px solid #e5e7eb; padding:18px 0;}
+  .faq-item h4{margin-bottom:6px;}
+  .faq-item p{color:var(--gray); font-size:.95rem;}
+  .booking{background:var(--navy); color:#fff; text-align:center;}
+  .booking h2{color:#fff;}
+  .booking p{color:#d1d5db; margin-bottom:24px;}
+  .book-btn{background:var(--gold); color:var(--navy); padding:16px 36px; border-radius:30px; font-weight:700; font-size:1.05rem; display:inline-block;}
+  footer{background:#111827; color:#9ca3af; text-align:center; padding:40px 24px; font-size:.9rem;}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start;}
+  @media(max-width:700px){.contact-grid{grid-template-columns:1fr;}}
+  .contact-info p{margin-bottom:10px;}
+  form input, form textarea{width:100%; padding:12px 14px; border:1px solid #ddd; border-radius:8px; margin-bottom:14px; font-family:inherit;}
+  form button{background:var(--navy); color:#fff; padding:12px 28px; border:none; border-radius:8px; font-weight:700; cursor:pointer;}
+  .chatbot-note{position:fixed; bottom:20px; right:20px; background:var(--gold); color:var(--navy); padding:12px 18px; border-radius:30px; font-size:.85rem; font-weight:700; box-shadow:0 4px 14px rgba(0,0,0,.2);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <div class="logo">Top Knotch <span>Grooming</span></div>
+    <nav><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a href="#booking" class="cta-btn">Book Now</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <div class="badge"><span class="stars">★★★★★</span> 5.0 &middot; 57 reviews</div>
+    <h1>Spring, TX's most trusted home-based pet groomer</h1>
+    <p>14 years of gentle, professional grooming for dogs and cats. Real reviews, real results &mdash; now booking online.</p>
+    <a href="#booking" class="cta-btn" style="padding:14px 30px; font-size:1rem;">Schedule a Grooming Visit</a>
+  </div>
+  <div class="hero-img">🐾</div>
+</section>
+
+<section id="services">
+  <div class="section-inner">
+    <h2>Services</h2>
+    <p class="sub">Full-service grooming, tailored to your pet</p>
+    <div class="services-grid">
+      <div class="service-card"><div class="ico">🛁</div><h3>Full Groom & Bath</h3><p>Shampoo, blow-dry, brush-out, and breed-specific cut.</p></div>
+      <div class="service-card"><div class="ico">✂️</div><h3>Nail Trim & Ear Care</h3><p>Quick, low-stress nail trims and ear cleaning.</p></div>
+      <div class="service-card"><div class="ico">🐕</div><h3>Puppy's First Groom</h3><p>Gentle introduction sessions for young pets.</p></div>
+      <div class="service-card"><div class="ico">🏠</div><h3>Home-Based Comfort</h3><p>A calm, familiar setting instead of a busy salon.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="section-inner">
+    <h2>What Pet Parents Say</h2>
+    <p class="sub">5.0 average across 57 reviews</p>
+    <div class="review-grid">
+      <div class="review-card"><div class="stars">★★★★★</div><p>"Our dog actually looks forward to grooming day now &mdash; so much calmer than at the big chains."</p><div class="who">Spring, TX customer</div></div>
+      <div class="review-card"><div class="stars">★★★★★</div><p>"Fourteen years of experience really shows. Careful, patient, and always on time."</p><div class="who">Local pet owner</div></div>
+      <div class="review-card"><div class="stars">★★★★★</div><p>"Home-based setup means no crowded waiting room and a much happier pup."</p><div class="who">Verified client</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="section-inner faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item"><h4>Do you groom cats as well as dogs?</h4><p>Yes &mdash; both cats and dogs, all breeds and sizes welcome.</p></div>
+    <div class="faq-item"><h4>How do I book an appointment?</h4><p>Use the "Book Now" button above to pick a time that works for you, or call/text directly.</p></div>
+    <div class="faq-item"><h4>Where are you located?</h4><p>Home-based studio in Spring, TX &mdash; exact address shared upon booking.</p></div>
+    <div class="faq-item"><h4>Do you handle anxious or senior pets?</h4><p>Yes, gentle handling is a specialty, especially for nervous or older animals.</p></div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="section-inner">
+    <h2>Ready to Book?</h2>
+    <p>Pick a day and time that works &mdash; confirmed instantly.</p>
+    <a href="#" class="book-btn">Check Availability &rarr;</a>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-inner contact-grid">
+    <div class="contact-info">
+      <h2 style="text-align:left;">Get In Touch</h2>
+      <p>📍 Spring, TX 77373</p>
+      <p>📞 (832) 830-6111</p>
+      <p>✉️ topknotchgrooming23@gmail.com</p>
+      <p>🕐 By appointment, 7 days a week</p>
+    </div>
+    <form>
+      <input type="text" placeholder="Your name">
+      <input type="text" placeholder="Phone number">
+      <textarea rows="4" placeholder="Tell us about your pet"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>Top Knotch Grooming &middot; Spring, TX &middot; Built by HELIOS Web Agency</p>
+  <p style="margin-top:6px; font-size:.8rem;">DEMO SITE &mdash; built from public business & review data for outreach purposes.</p>
+</footer>
+
+<div class="chatbot-note">💬 AI Chat Assistant (live on launch)</div>
+
+</body>
+</html>
