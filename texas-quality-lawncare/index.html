@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Texas Quality Lawn Care | Cypress, TX | Lawn & Landscaping</title>
+<style>
+  :root{ --green:#2f5d34; --lime:#8bc34a; --cream:#f7f8f3; --gray:#5f6b66; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Segoe UI', system-ui, sans-serif; color:#1f2b22; background:var(--cream); line-height:1.6;}
+  a{text-decoration:none; color:inherit;}
+  header{background:var(--green); color:#fff; position:sticky; top:0; z-index:100;}
+  .nav-wrap{max-width:1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:16px 24px;}
+  .logo{font-size:1.35rem; font-weight:800;}
+  .logo span{color:var(--lime);}
+  nav ul{list-style:none; display:flex; gap:26px;}
+  .cta-btn{background:var(--lime); color:#1f2b22; padding:10px 22px; border-radius:6px; font-weight:700;}
+  .hero{background:linear-gradient(135deg,#2f5d34,#4a7a4f); color:#fff; padding:80px 24px;}
+  .hero-inner{max-width:1100px; margin:0 auto; display:flex; align-items:center; gap:50px; flex-wrap:wrap;}
+  .hero-text{flex:1; min-width:280px;}
+  .hero-text h1{font-size:2.6rem; margin-bottom:16px;}
+  .hero-text p{font-size:1.1rem; opacity:.9; margin-bottom:26px; max-width:480px;}
+  .badge{display:inline-flex; gap:8px; background:rgba(255,255,255,.15); padding:8px 16px; border-radius:30px; font-size:.9rem; font-weight:600; margin-bottom:20px;}
+  .stars{color:var(--lime);}
+  .hero-img{flex:1; min-width:260px; height:300px; border-radius:16px; background:rgba(255,255,255,.12); display:flex; align-items:center; justify-content:center; font-size:5rem;}
+  section{padding:60px 24px;}
+  .section-inner{max-width:1100px; margin:0 auto;}
+  h2{font-size:2rem; margin-bottom:12px; text-align:center; color:var(--green);}
+  .sub{text-align:center; color:var(--gray); margin-bottom:40px;}
+  .services-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:24px;}
+  .service-card{background:#fff; padding:28px; border-radius:12px; box-shadow:0 4px 14px rgba(0,0,0,.05); text-align:center; border-top:4px solid var(--lime);}
+  .service-card .ico{font-size:2.2rem; margin-bottom:12px;}
+  .reviews{background:#fff;}
+  .review-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px;}
+  .review-card{background:var(--cream); padding:24px; border-radius:12px;}
+  .review-card p{font-style:italic; margin-bottom:12px;}
+  .review-card .who{font-weight:700; font-size:.9rem; color:var(--green);}
+  .faq{max-width:760px; margin:0 auto;}
+  .faq-item{border-bottom:1px solid #dfe3dd; padding:18px 0;}
+  .faq-item h4{margin-bottom:6px;}
+  .faq-item p{color:var(--gray); font-size:.95rem;}
+  .booking{background:var(--green); color:#fff; text-align:center;}
+  .booking h2{color:#fff;}
+  .booking p{opacity:.85; margin-bottom:24px;}
+  .book-btn{background:var(--lime); color:#1f2b22; padding:16px 36px; border-radius:6px; font-weight:700; font-size:1.05rem; display:inline-block;}
+  footer{background:#16231a; color:#9aa89f; text-align:center; padding:40px 24px; font-size:.9rem;}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start;}
+  @media(max-width:700px){.contact-grid{grid-template-columns:1fr;}}
+  .contact-info p{margin-bottom:10px;}
+  form input, form textarea{width:100%; padding:12px 14px; border:1px solid #ddd; border-radius:8px; margin-bottom:14px; font-family:inherit;}
+  form button{background:var(--green); color:#fff; padding:12px 28px; border:none; border-radius:8px; font-weight:700; cursor:pointer;}
+  .chatbot-note{position:fixed; bottom:20px; right:20px; background:var(--lime); color:#1f2b22; padding:12px 18px; border-radius:30px; font-size:.85rem; font-weight:700; box-shadow:0 4px 14px rgba(0,0,0,.2);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <div class="logo">Texas Quality <span>Lawn Care</span></div>
+    <nav><ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a href="#booking" class="cta-btn">Get a Free Quote</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="badge"><span class="stars">★★★★★</span> 100% recommended &middot; 19 reviews</div>
+      <h1>Cypress, TX's most recommended lawn care team</h1>
+      <p>Affordable, reliable lawn maintenance and landscaping &mdash; quality work, every visit, guaranteed.</p>
+      <a href="#booking" class="cta-btn" style="padding:14px 30px; font-size:1rem;">Get Your Free Quote</a>
+    </div>
+    <div class="hero-img">🌱</div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-inner">
+    <h2>Services</h2>
+    <p class="sub">Full-service lawn & landscape care for Cypress-area homes</p>
+    <div class="services-grid">
+      <div class="service-card"><div class="ico">🌿</div><h3>Weekly Mowing</h3><p>Mow, edge, and blow &mdash; consistent, on-schedule service.</p></div>
+      <div class="service-card"><div class="ico">🌳</div><h3>Landscaping & Design</h3><p>Beds, mulch, and plantings that boost curb appeal.</p></div>
+      <div class="service-card"><div class="ico">💧</div><h3>Irrigation & Fertilization</h3><p>Seasonal treatment plans to keep your lawn green year-round.</p></div>
+      <div class="service-card"><div class="ico">🍂</div><h3>Cleanups</h3><p>Spring/fall cleanups, leaf removal, and storm debris hauling.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="section-inner">
+    <h2>What Neighbors Say</h2>
+    <p class="sub">100% recommend rating across 19 reviews</p>
+    <div class="review-grid">
+      <div class="review-card"><p>"Shows up every week like clockwork &mdash; yard has never looked better."</p><div class="who">Cypress homeowner</div></div>
+      <div class="review-card"><p>"Fair pricing and always responsive when we need something extra done."</p><div class="who">Verified client</div></div>
+      <div class="review-card"><p>"Switched from a bigger company and the difference in care is obvious."</p><div class="who">Local customer</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="section-inner faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item"><h4>What areas do you serve?</h4><p>Cypress and the surrounding NW Houston area.</p></div>
+    <div class="faq-item"><h4>How do I get a quote?</h4><p>Fill out the contact form or call/text &mdash; most quotes are same-day.</p></div>
+    <div class="faq-item"><h4>Do you offer recurring service plans?</h4><p>Yes &mdash; weekly, bi-weekly, and seasonal plans available.</p></div>
+    <div class="faq-item"><h4>Are you licensed and insured?</h4><p>Yes, fully insured for residential and light commercial properties.</p></div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="section-inner">
+    <h2>Get Your Free Quote</h2>
+    <p>Tell us about your yard &mdash; we'll get back to you same day.</p>
+    <a href="#" class="book-btn">Request a Quote &rarr;</a>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-inner contact-grid">
+    <div class="contact-info">
+      <h2 style="text-align:left;">Get In Touch</h2>
+      <p>📍 Cypress, TX</p>
+      <p>📞 (832) 863-6658</p>
+      <p>✉️ texasqualitylawncare@gmail.com</p>
+      <p>🕐 Mon &ndash; Sat, 7am &ndash; 6pm</p>
+    </div>
+    <form>
+      <input type="text" placeholder="Your name">
+      <input type="text" placeholder="Phone number">
+      <textarea rows="4" placeholder="Tell us about your property"></textarea>
+      <button type="submit">Request Quote</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>Texas Quality Lawn Care &middot; Cypress, TX &middot; Built by HELIOS Web Agency</p>
+  <p style="margin-top:6px; font-size:.8rem;">DEMO SITE &mdash; built from public business & review data for outreach purposes.</p>
+</footer>
+
+<div class="chatbot-note">💬 AI Chat Assistant (live on launch)</div>
+
+</body>
+</html>
