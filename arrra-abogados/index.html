@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARRRA Abogados | Querétaro Centro | Despacho Jurídico</title>
+<style>
+  :root{ --wine:#5c1f2e; --gold:#b58a4a; --cream:#f8f5f1; --gray:#6b6560; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Georgia', 'Segoe UI', serif; color:#2b2320; background:var(--cream); line-height:1.6;}
+  a{text-decoration:none; color:inherit;}
+  header{background:var(--wine); color:#fff; position:sticky; top:0; z-index:100;}
+  .nav-wrap{max-width:1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:18px 24px; font-family:'Segoe UI',sans-serif;}
+  .logo{font-size:1.4rem; font-weight:700; letter-spacing:.5px;}
+  .logo span{color:var(--gold);}
+  nav ul{list-style:none; display:flex; gap:26px;}
+  .cta-btn{background:var(--gold); color:#2b2320; padding:10px 22px; border-radius:4px; font-weight:700; font-family:'Segoe UI',sans-serif;}
+  .hero{max-width:1100px; margin:0 auto; padding:80px 24px 60px; display:flex; align-items:center; gap:50px; flex-wrap:wrap;}
+  .hero-text{flex:1; min-width:280px;}
+  .hero-text h1{font-size:2.5rem; margin-bottom:18px; line-height:1.2;}
+  .hero-text p{font-size:1.1rem; color:var(--gray); margin-bottom:26px; max-width:480px; font-family:'Segoe UI',sans-serif;}
+  .badge{display:inline-flex; gap:8px; background:#fff; border:1px solid #e5ded6; padding:8px 16px; border-radius:4px; font-size:.9rem; font-weight:600; margin-bottom:20px; font-family:'Segoe UI',sans-serif;}
+  .hero-img{flex:1; min-width:260px; height:320px; border-radius:4px; background:linear-gradient(135deg,#5c1f2e22,#b58a4a22); display:flex; align-items:center; justify-content:center; font-size:5rem;}
+  section{padding:60px 24px;}
+  .section-inner{max-width:1100px; margin:0 auto;}
+  h2{font-size:2rem; margin-bottom:12px; text-align:center; color:var(--wine);}
+  .sub{text-align:center; color:var(--gray); margin-bottom:40px; font-family:'Segoe UI',sans-serif;}
+  .services-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:24px; font-family:'Segoe UI',sans-serif;}
+  .service-card{background:#fff; padding:28px; border-radius:6px; box-shadow:0 4px 14px rgba(0,0,0,.05); text-align:center; border-bottom:3px solid var(--gold);}
+  .service-card .ico{font-size:2.2rem; margin-bottom:12px;}
+  .reviews{background:#fff;}
+  .review-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; font-family:'Segoe UI',sans-serif;}
+  .review-card{background:var(--cream); padding:24px; border-radius:6px;}
+  .review-card p{font-style:italic; margin-bottom:12px;}
+  .review-card .who{font-weight:700; font-size:.9rem; color:var(--wine);}
+  .faq{max-width:760px; margin:0 auto; font-family:'Segoe UI',sans-serif;}
+  .faq-item{border-bottom:1px solid #e5ded6; padding:18px 0;}
+  .faq-item h4{margin-bottom:6px;}
+  .faq-item p{color:var(--gray); font-size:.95rem;}
+  .booking{background:var(--wine); color:#fff; text-align:center; font-family:'Segoe UI',sans-serif;}
+  .booking h2{color:#fff;}
+  .booking p{opacity:.85; margin-bottom:24px;}
+  .book-btn{background:var(--gold); color:#2b2320; padding:16px 36px; border-radius:4px; font-weight:700; font-size:1.05rem; display:inline-block;}
+  footer{background:#241a1c; color:#a89a94; text-align:center; padding:40px 24px; font-size:.9rem; font-family:'Segoe UI',sans-serif;}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; font-family:'Segoe UI',sans-serif;}
+  @media(max-width:700px){.contact-grid{grid-template-columns:1fr;}}
+  .contact-info p{margin-bottom:10px;}
+  form input, form textarea{width:100%; padding:12px 14px; border:1px solid #ddd; border-radius:4px; margin-bottom:14px; font-family:inherit;}
+  form button{background:var(--wine); color:#fff; padding:12px 28px; border:none; border-radius:4px; font-weight:700; cursor:pointer;}
+  .chatbot-note{position:fixed; bottom:20px; right:20px; background:var(--gold); color:#2b2320; padding:12px 18px; border-radius:30px; font-size:.85rem; font-weight:700; box-shadow:0 4px 14px rgba(0,0,0,.2); font-family:'Segoe UI',sans-serif;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <div class="logo">ARRRA <span>Abogados</span></div>
+    <nav><ul>
+      <li><a href="#servicios">Áreas de Práctica</a></li>
+      <li><a href="#resenas">Reseñas</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul></nav>
+    <a href="#agendar" class="cta-btn">Agendar Consulta</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <div class="badge">⚖️ Despacho jurídico &middot; Querétaro Centro</div>
+    <h1>Asesoría legal seria y cercana en el corazón de Querétaro</h1>
+    <p>Derecho Penal, Corporativo, Civil y Laboral. Atención directa, profesional y con resultados.</p>
+    <a href="#agendar" class="cta-btn" style="padding:14px 30px; font-size:1rem; font-family:'Segoe UI',sans-serif;">Agenda tu Consulta</a>
+  </div>
+  <div class="hero-img">⚖️</div>
+</section>
+
+<section id="servicios">
+  <div class="section-inner">
+    <h2>Áreas de Práctica</h2>
+    <p class="sub">Representación legal integral para personas y empresas</p>
+    <div class="services-grid">
+      <div class="service-card"><div class="ico">🏛️</div><h3>Derecho Penal</h3><p>Defensa y representación en procesos penales.</p></div>
+      <div class="service-card"><div class="ico">🏢</div><h3>Derecho Corporativo</h3><p>Constitución de sociedades, contratos y asesoría empresarial.</p></div>
+      <div class="service-card"><div class="ico">📄</div><h3>Derecho Civil</h3><p>Contratos, propiedad y litigio civil.</p></div>
+      <div class="service-card"><div class="ico">👔</div><h3>Derecho Laboral</h3><p>Asesoría patronal y defensa de trabajadores.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="resenas">
+  <div class="section-inner">
+    <h2>Lo Que Dicen Nuestros Clientes</h2>
+    <p class="sub">Reseñas verificadas de clientes en Querétaro</p>
+    <div class="review-grid">
+      <div class="review-card"><p>"Trato profesional y claro desde la primera consulta."</p><div class="who">Cliente en Querétaro</div></div>
+      <div class="review-card"><p>"Resolvieron mi caso corporativo con rapidez y seriedad."</p><div class="who">Cliente verificado</div></div>
+      <div class="review-card"><p>"Explican todo con paciencia, sin tecnicismos innecesarios."</p><div class="who">Cliente local</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="section-inner faq">
+    <h2>Preguntas Frecuentes</h2>
+    <div class="faq-item"><h4>¿Cómo agendo una consulta?</h4><p>Usa el botón "Agendar Consulta" o llámanos directamente.</p></div>
+    <div class="faq-item"><h4>¿Dónde se encuentran?</h4><p>Av. Universidad #190, 2do Piso #202-A, Plaza del Río, Col. El Retablo, Santiago de Querétaro.</p></div>
+    <div class="faq-item"><h4>¿Atienden casos fuera de Querétaro?</h4><p>Sí, atendemos casos en todo el estado y coordinamos representación foránea cuando es necesario.</p></div>
+    <div class="faq-item"><h4>¿La primera consulta tiene costo?</h4><p>Contáctanos para conocer el esquema de honorarios según tu caso.</p></div>
+  </div>
+</section>
+
+<section class="booking" id="agendar">
+  <div class="section-inner">
+    <h2>Agenda tu Consulta</h2>
+    <p>Cuéntanos brevemente tu caso y te contactamos el mismo día.</p>
+    <a href="#" class="book-btn">Agendar Ahora &rarr;</a>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="section-inner contact-grid">
+    <div class="contact-info">
+      <h2 style="text-align:left;">Contáctanos</h2>
+      <p>📍 Av. Universidad #190, 2do Piso #202-A, Plaza del Río, Querétaro</p>
+      <p>📘 facebook.com/arrraabogados</p>
+      <p>🕐 Lun &ndash; Vie, 9am &ndash; 7pm</p>
+    </div>
+    <form>
+      <input type="text" placeholder="Tu nombre">
+      <input type="text" placeholder="Teléfono">
+      <textarea rows="4" placeholder="Describe brevemente tu caso"></textarea>
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>ARRRA Abogados &middot; Querétaro Centro &middot; Sitio construido por HELIOS Web Agency</p>
+  <p style="margin-top:6px; font-size:.8rem;">SITIO DEMO &mdash; construido a partir de datos públicos del negocio con fines de presentación.</p>
+</footer>
+
+<div class="chatbot-note">💬 Asistente Virtual IA (activo al lanzamiento)</div>
+
+</body>
+</html>
